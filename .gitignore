@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Course data (not redistributed) and generated files
+*.csv
+fig_model_comparison.png
+
+# Original exam hand-in (duplicates of the files here)
+/report_exam_fall_2026/
+*.zip
